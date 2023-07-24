@@ -1,5 +1,3 @@
-To be updated
-
 ## Transifex specific
 
 ### Recommended editor preferences
