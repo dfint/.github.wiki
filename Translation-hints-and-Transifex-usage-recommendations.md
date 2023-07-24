@@ -1,5 +1,3 @@
-# Translation hints and Transifex usage recommendations
-
 To be updated
 
 ## Transifex specific
