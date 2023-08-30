@@ -97,4 +97,4 @@ Unknown yet
 ```
 ### [PREFSTRING:...]
 
-Prefstring text is a part of a phrase "He likes <objects> for their <prefstring>". So prefstrings should be in the corresponding form (if this is applicable for your language).
+Prefstring text is a part of a phrase `He likes <objects> for their <prefstring>`. So prefstrings should be in the corresponding form (if this is applicable for your language).
