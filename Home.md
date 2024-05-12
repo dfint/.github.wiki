@@ -1,1 +1,1 @@
-- [Translation hints and Transifex usage recommendations](https://github.com/dfint/.github/wiki/Translation-hints-and-Transifex-usage-recommendations)
+- [Translation Tips and Transifex Usage Recommendations](https://github.com/dfint/.github/wiki/Translation-Tips-and-Transifex-Usage-Recommendations)
